@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lutfi Muhamad Majid — Odoo ERP &amp; Full-Stack Automation Engineer</title>
+  <meta name="description" content="Independent Odoo ERP (v14–v19) and full-stack automation engineer based in Yogyakarta (UTC+7). Available for direct remote contracts, partner overflow work, and product teams across UAE/KSA, Australia/NZ, Europe, and the US.">
+  <meta name="theme-color" content="#0F4C81">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lutfi Muhamad Majid — Odoo ERP &amp; Full-Stack Automation Engineer">
+  <meta property="og:description" content="Odoo v14–v19 custom modules, PostgreSQL concurrency, Next.js/TypeScript, n8n HMAC workflows, and Playwright automation. Direct remote contractor from Yogyakarta (UTC+7).">
+  <meta property="og:url" content="https://lutv.github.io/">
+  <meta property="og:image" content="https://lutv.github.io/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lutfi Muhamad Majid — Odoo ERP &amp; Full-Stack Automation Engineer">
+  <meta name="twitter:description" content="Direct remote contractor for Odoo v14–v19, full-stack web systems, and automated QA/workflows.">
+  <meta name="twitter:image" content="https://lutv.github.io/og-card.png">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-current="page">
+        <span class="brand-mark" aria-hidden="true">LM</span>
+        <span class="brand-name">Lutfi Majid</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#availability">Availability</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary btn-nav" href="mailto:lutfimajid128@gmail.com?subject=Remote%20Contract%20%2F%20Project%20Inquiry">Email for availability</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Odoo ERP engineering and full-stack automation <mark class="editorial-mark">built to run in production</mark>.</h1>
+          <p class="lead">Four years shipping custom Odoo v14–v19 modules, PostgreSQL-backed web apps, and Playwright test suites for real retail, logistics, and finance teams. I work remotely from Yogyakarta (UTC+7) with direct contractors, Odoo partners, and product teams across UAE/KSA, Australia/NZ, Europe, and the US.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:lutfimajid128@gmail.com?subject=Project%20Brief%20for%20Lutfi%20Majid">Email about a project</a>
+            <a class="btn btn-secondary" href="https://github.com/lutv" target="_blank" rel="noopener noreferrer">Inspect GitHub</a>
+          </div>
+        </div>
+
+        <aside class="spec-sheet" aria-label="Contractor specification summary">
+          <table class="ledger-table spec-table">
+            <caption class="sr-only">Availability and technical stack summary</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Base</th>
+                <td>Yogyakarta, Indonesia (<span class="mono">UTC+7</span>)</td>
+              </tr>
+              <tr>
+                <th scope="row">Engagement</th>
+                <td>Direct contract, retainer, or EOR</td>
+              </tr>
+              <tr>
+                <th scope="row">Core ERP</th>
+                <td>Odoo <span class="mono">v14–v19</span> (Community &amp; Enterprise)</td>
+              </tr>
+              <tr>
+                <th scope="row">Core Web</th>
+                <td>Next.js, TypeScript, Python, PostgreSQL</td>
+              </tr>
+              <tr>
+                <th scope="row">Automation</th>
+                <td>n8n, Playwright, MCP, Linux/Docker</td>
+              </tr>
+              <tr>
+                <th scope="row">Availability</th>
+                <td>Immediate start</td>
+              </tr>
+            </tbody>
+          </table>
+        </aside>
+      </div>
+    </section>
+
+    <section id="work" class="section-band">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected public work</h2>
+          <p class="section-intro">Three verifiable repositories showing how I handle database concurrency, access control, signed webhooks, and browser automation.</p>
+        </div>
+
+        <article class="work-lead">
+          <div class="work-lead-body">
+            <div class="work-meta mono">Odoo 19 Community, Python, PostgreSQL, QWeb</div>
+            <h3>ski_asset_loan</h3>
+            <p>An office asset lending module engineered to stay accurate under concurrent administrator requests. Double-booking is blocked at three layers: ORM validation, PostgreSQL row-level locks (<code class="inline-code">SELECT ... FOR UPDATE</code>), and a partial unique index across active loans. Business dates normalize to <code class="inline-code">Asia/Jakarta</code> so daily cron fines never shift around UTC midnight.</p>
+            <div class="work-links">
+              <a class="text-link" href="https://github.com/lutv/ski_asset_loan" target="_blank" rel="noopener noreferrer">View repository</a>
+            </div>
+          </div>
+          <div class="work-lead-specs">
+            <table class="ledger-table">
+              <caption class="sr-only">Key implementation details for ski_asset_loan</caption>
+              <tbody>
+                <tr>
+                  <th scope="row">Concurrency</th>
+                  <td>Row lock + partial unique index</td>
+                </tr>
+                <tr>
+                  <th scope="row">Security</th>
+                  <td>Server-locked asset states &amp; <span class="mono">ir.rule</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Reporting</th>
+                  <td>QWeb PDF receipt + <span class="mono">mail.thread</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Tests</th>
+                  <td><span class="mono">TransactionCase</span> + <span class="mono">freezegun</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <div class="work-pair">
+          <article class="work-card work-card-wide">
+            <div class="work-meta mono">Next.js 16, TypeScript, Clerk, Convex, n8n</div>
+            <h3>LendLoop</h3>
+            <p>A neighborhood tool-lending board wired end-to-end with Clerk authentication, Convex server-enforced RBAC (<span class="mono">user</span> / <span class="mono">admin</span>), and self-hosted n8n workflows via Docker Compose. Webhook calls verify Web Crypto HMAC-SHA256 signatures in constant time, overdue reminder write-backs stay idempotent across retries, and an error workflow prevents silent failures.</p>
+            <div class="work-links">
+              <a class="text-link" href="https://github.com/lutv/lendloop" target="_blank" rel="noopener noreferrer">View repository</a>
+            </div>
+          </article>
+
+          <article class="work-card work-card-narrow">
+            <div class="work-meta mono">Playwright, MCP Server, Chrome MV3</div>
+            <h3>FlowSnap</h3>
+            <p>An autonomous UI action recorder and SOP synthesizer. Records browser clicks and states via an MV3 extension, validates step graphs deterministically, and outputs repeatable guides through Playwright and an MCP server.</p>
+            <div class="work-links">
+              <a class="text-link" href="https://github.com/lutv/flowsnap" target="_blank" rel="noopener noreferrer">View repository</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities" class="section-band section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Capabilities and production history</h2>
+          <p class="section-intro">Two practical tracks backed by daily production deployments, audits, and operations support.</p>
+        </div>
+
+        <div class="cap-grid">
+          <div class="cap-block">
+            <h3>Odoo ERP and business systems</h3>
+            <ul class="clean-list">
+              <li>Custom module development across Odoo v14–v19 (Community and Enterprise) with Python ORM, XML views, OWL, and QWeb reports.</li>
+              <li>Accounting and bank reconciliation workflows, multi-company setups, inventory, purchasing, warehouse, and retail POS flows.</li>
+              <li>Access control design and security audits, including a 44-entity, 31-role RBAC review for enterprise ERP governance.</li>
+              <li>External API and webhook bridges linking Odoo with e-commerce storefronts, payment records, and internal operations tools.</li>
+            </ul>
+          </div>
+
+          <div class="cap-block">
+            <h3>Full-stack web, QA, and automation</h3>
+            <ul class="clean-list">
+              <li>Full-stack applications built with TypeScript, React, Next.js, Node.js, Python, and PostgreSQL.</li>
+              <li>Production operations on Linux Ubuntu servers with Docker, Docker Compose, Nginx reverse proxies, and PostgreSQL backups.</li>
+              <li>Automated browser and regression QA using Playwright (24+ production verification scripts across multi-role workflows).</li>
+              <li>Signed, retry-safe n8n workflow automation and MCP-based developer tooling for internal documentation and triage.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="history-wrap">
+          <h3>Experience ledger</h3>
+          <div class="table-scroll">
+            <table class="ledger-table history-table">
+              <thead>
+                <tr>
+                  <th scope="col">Period</th>
+                  <th scope="col">Organization</th>
+                  <th scope="col">Role and scope</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono nowrap">Jul 2026 – Present</td>
+                  <td>PT Solutionlabs Grup Indonesia</td>
+                  <td>Freelance Odoo Developer &amp; QA — Odoo 19 accounting and bank reconciliation, 24 Playwright verification scripts, and 44-entity / 31-role RBAC audit.</td>
+                </tr>
+                <tr>
+                  <td class="mono nowrap">Oct 2025 – Nov 2026</td>
+                  <td>PT Sinergi Ketahanan Pangan (Chickin Indonesia)</td>
+                  <td>Odoo ERP Developer — supply-chain, inventory, warehouse, purchasing, and sales customization for food and poultry operations.</td>
+                </tr>
+                <tr>
+                  <td class="mono nowrap">Feb 2021 – Present</td>
+                  <td>Nadiraa Hijab</td>
+                  <td>Software &amp; ERP Engineer — retail POS, multi-channel inventory, WooCommerce storefront operations, and custom Odoo integrations.</td>
+                </tr>
+                <tr>
+                  <td class="mono nowrap">May 2018 – Jan 2021</td>
+                  <td>PT Aseli Dagadu Djokdja</td>
+                  <td>IT &amp; Systems Support — retail operations software, hardware troubleshooting, and internal database support.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="availability" class="section-band">
+      <div class="container">
+        <div class="section-head">
+          <h2>Timezone overlap and engagement terms</h2>
+          <p class="section-intro">Clear working windows from Yogyakarta (<span class="mono">UTC+7</span>) so distributed standups and incident triage stay predictable.</p>
+        </div>
+
+        <div class="table-scroll">
+          <table class="ledger-table overlap-table">
+            <thead>
+              <tr>
+                <th scope="col">Region</th>
+                <th scope="col">Daily overlap</th>
+                <th scope="col">Practical working window</th>
+                <th scope="col">Typical fit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Australia (<span class="mono">AEST / AEDT</span>)</td>
+                <td class="mono nowrap">6–8 hours</td>
+                <td>Morning to mid-afternoon</td>
+                <td>Live pairing, Odoo partner delivery</td>
+              </tr>
+              <tr>
+                <td>New Zealand (<span class="mono">NZST / NZDT</span>)</td>
+                <td class="mono nowrap">4–6 hours</td>
+                <td>Morning to early afternoon</td>
+                <td>Live standups and sprint execution</td>
+              </tr>
+              <tr>
+                <td>UAE / KSA (<span class="mono">GST / AST</span>)</td>
+                <td class="mono nowrap">5–6 hours</td>
+                <td>Afternoon to evening</td>
+                <td>Direct Odoo contractor or retainer</td>
+              </tr>
+              <tr>
+                <td>Europe (<span class="mono">CET / CEST</span>)</td>
+                <td class="mono nowrap">3–4 hours</td>
+                <td>Late afternoon to evening</td>
+                <td>Mid-day reviews and async shipping</td>
+              </tr>
+              <tr>
+                <td>United States (<span class="mono">EST / PST</span>)</td>
+                <td class="mono nowrap">Async-first</td>
+                <td>EST morning standup + written handoffs</td>
+                <td>Product engineering and QA automation</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="engagement-note">Education: B.Sc. in Informatics (<span class="mono">S-1 Informatika</span>), Universitas PGRI Yogyakarta, GPA <span class="mono">3.81 / 4.00</span>. Payments and contracts supported via direct invoice (Wise), Deel, or Remote.com EOR.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section-band section-alt">
+      <div class="container contact-grid">
+        <div>
+          <h2>Start a conversation</h2>
+          <p class="section-intro">Send a brief note describing your Odoo version, web stack, timeline, and whether you need a fixed-scope project, overflow partner support, or a full-time remote contractor.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:lutfimajid128@gmail.com?subject=Project%20Brief%20for%20Lutfi%20Majid">Send project brief</a>
+            <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="lutfimajid128@gmail.com">Copy email address</button>
+          </div>
+          <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="contact-links">
+          <table class="ledger-table">
+            <caption class="sr-only">Direct contact links</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Email</th>
+                <td><a class="text-link mono" href="mailto:lutfimajid128@gmail.com">lutfimajid128@gmail.com</a></td>
+              </tr>
+              <tr>
+                <th scope="row">GitHub</th>
+                <td><a class="text-link mono" href="https://github.com/lutv" target="_blank" rel="noopener noreferrer">github.com/lutv</a></td>
+              </tr>
+              <tr>
+                <th scope="row">LinkedIn</th>
+                <td><a class="text-link mono" href="https://www.linkedin.com/in/lutfi-majid-950857172" target="_blank" rel="noopener noreferrer">in/lutfi-majid-950857172</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Lutfi Muhamad Majid — Yogyakarta, Indonesia (<span class="mono">UTC+7</span>)</p>
+      <p>Static HTML and CSS. No trackers.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("copy-email-btn");
+      var out = document.getElementById("copy-feedback");
+      if (!btn || !out) return;
+      btn.addEventListener("click", function () {
+        var email = btn.getAttribute("data-email") || "";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () {
+            out.textContent = "Copied " + email + " to clipboard.";
+          }).catch(function () {
+            out.textContent = "Email: " + email;
+          });
+        } else {
+          out.textContent = "Email: " + email;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
