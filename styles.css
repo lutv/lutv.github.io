@@ -481,6 +481,37 @@ button:focus-visible {
   width: 38%;
 }
 
+.modules-table th,
+.modules-table td {
+  display: block;
+  width: 100%;
+}
+
+.modules-table tr {
+  display: block;
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.modules-table tr:last-child {
+  border-bottom: 0;
+}
+
+.modules-table th {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text);
+  padding: 0 0 2px 0;
+  border-bottom: 0;
+}
+
+.modules-table td {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  padding: 0;
+  border-bottom: 0;
+}
+
 .work-lead-specs td {
   padding-right: 0;
 }
@@ -509,6 +540,9 @@ button:focus-visible {
 .work-links {
   margin-top: auto;
   padding-top: var(--space-2);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
 }
 
 /* Capabilities */

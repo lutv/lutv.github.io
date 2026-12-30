@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lutfi Muhamad Majid — Odoo ERP &amp; Full-Stack Automation Engineer</title>
-  <meta name="description" content="Independent Odoo ERP (v14–v19) and full-stack automation engineer based in Yogyakarta (UTC+7). Available for direct remote contracts, partner overflow work, and product teams across UAE/KSA, Australia/NZ, Europe, and the US.">
+  <meta name="description" content="Independent Odoo ERP (v14–v19) and full-stack automation engineer based in Yogyakarta (UTC+7). Builder of the 7-module Primanova Odoo 18/19 Apps suite, luvus-tg-bridge, and FlowSnap. Available for direct remote contracts across UAE/KSA, Australia/NZ, Europe, and the US.">
   <meta name="theme-color" content="#0F4C81">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Lutfi Muhamad Majid — Odoo ERP &amp; Full-Stack Automation Engineer">
-  <meta property="og:description" content="Odoo v14–v19 custom modules, PostgreSQL concurrency, Next.js/TypeScript, n8n HMAC workflows, and Playwright automation. Direct remote contractor from Yogyakarta (UTC+7).">
+  <meta property="og:description" content="7-module Primanova Odoo 18/19 Apps suite, zero-dependency Node.js Telegram agent bridge (luvus-tg-bridge), and Playwright/MCP automation (FlowSnap). Direct remote contractor from Yogyakarta (UTC+7).">
   <meta property="og:url" content="https://lutv.github.io/">
   <meta property="og:image" content="https://lutv.github.io/og-card.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lutfi Muhamad Majid — Odoo ERP &amp; Full-Stack Automation Engineer">
-  <meta name="twitter:description" content="Direct remote contractor for Odoo v14–v19, full-stack web systems, and automated QA/workflows.">
+  <meta name="twitter:description" content="Direct remote contractor for Odoo 18/19 Apps, Node.js/TypeScript systems, and Playwright/MCP automation.">
   <meta name="twitter:image" content="https://lutv.github.io/og-card.png">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -91,38 +91,52 @@
     <section id="work" class="section-band">
       <div class="container">
         <div class="section-head">
-          <h2>Selected public work</h2>
-          <p class="section-intro">Three verifiable repositories showing how I handle database concurrency, access control, signed webhooks, and browser automation.</p>
+          <h2>Selected work</h2>
+          <p class="section-intro">Production Odoo modules and open-source developer tools I designed, built, and shipped.</p>
         </div>
 
         <article class="work-lead">
           <div class="work-lead-body">
-            <div class="work-meta mono">Odoo 19 Community, Python, PostgreSQL, QWeb</div>
-            <h3>ski_asset_loan</h3>
-            <p>An office asset lending module engineered to stay accurate under concurrent administrator requests. Double-booking is blocked at three layers: ORM validation, PostgreSQL row-level locks (<code class="inline-code">SELECT ... FOR UPDATE</code>), and a partial unique index across active loans. Business dates normalize to <code class="inline-code">Asia/Jakarta</code> so daily cron fines never shift around UTC midnight.</p>
+            <div class="work-meta mono">Odoo 18 &amp; 19, Python, PostgreSQL, QWeb</div>
+            <h3>Primanova Odoo Apps Suite</h3>
+            <p>A 7-module commercial Odoo 18/19 suite covering multi-SKU batch manufacturing yield and waste analytics, FIFO stock opname and cycle counting, per-UoM Google Sheets pricelist sync, inter-company purchase-to-sale automation, shortage POs, per-line discounts, and contact type segmentation.</p>
             <div class="work-links">
-              <a class="text-link" href="https://github.com/lutv/ski_asset_loan" target="_blank" rel="noopener noreferrer">View repository</a>
+              <a class="text-link" href="https://apps.odoo.com/apps/modules/browse?author=Primanova" target="_blank" rel="noopener noreferrer">Browse Odoo Apps Store</a>
+              <a class="text-link" href="https://apps.odoo.com/apps/modules/19.0/mrp_production_batch" target="_blank" rel="noopener noreferrer">MRP Batch (v19)</a>
+              <a class="text-link" href="https://apps.odoo.com/apps/modules/19.0/google_pricelist_connector" target="_blank" rel="noopener noreferrer">Google Pricelist Sync (v19)</a>
             </div>
           </div>
           <div class="work-lead-specs">
-            <table class="ledger-table">
-              <caption class="sr-only">Key implementation details for ski_asset_loan</caption>
+            <table class="ledger-table modules-table">
+              <caption class="sr-only">Modules in the Primanova Odoo 18/19 Apps suite</caption>
               <tbody>
                 <tr>
-                  <th scope="row">Concurrency</th>
-                  <td>Row lock + partial unique index</td>
+                  <th scope="row"><span class="mono">mrp_production_batch</span></th>
+                  <td>Multi-SKU batch manufacturing, yield/waste &amp; kit packs</td>
                 </tr>
                 <tr>
-                  <th scope="row">Security</th>
-                  <td>Server-locked asset states &amp; <span class="mono">ir.rule</span></td>
+                  <th scope="row"><span class="mono">google_pricelist_connector</span></th>
+                  <td>Per-UoM Google Sheets pricelist sync with audit trail</td>
                 </tr>
                 <tr>
-                  <th scope="row">Reporting</th>
-                  <td>QWeb PDF receipt + <span class="mono">mail.thread</span></td>
+                  <th scope="row"><span class="mono">stock_opname</span></th>
+                  <td>FIFO opening stock, cycle count, blind count &amp; Excel/PDF</td>
                 </tr>
                 <tr>
-                  <th scope="row">Tests</th>
-                  <td><span class="mono">TransactionCase</span> + <span class="mono">freezegun</span></td>
+                  <th scope="row"><span class="mono">intercompany_purchase</span></th>
+                  <td>Inter-company PO-to-SO automation with product mapping</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="mono">sale_purchase_shortage</span></th>
+                  <td>Automated PO creation from SO stock shortages</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="mono">pmv_sale_purchase_discount</span></th>
+                  <td>Per-line percentage or nominal discounts on SO/PO</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="mono">base_contact_type</span></th>
+                  <td>User, customer, and supplier contact segmentation</td>
                 </tr>
               </tbody>
             </table>
@@ -131,11 +145,11 @@
 
         <div class="work-pair">
           <article class="work-card work-card-wide">
-            <div class="work-meta mono">Next.js 16, TypeScript, Clerk, Convex, n8n</div>
-            <h3>LendLoop</h3>
-            <p>A neighborhood tool-lending board wired end-to-end with Clerk authentication, Convex server-enforced RBAC (<span class="mono">user</span> / <span class="mono">admin</span>), and self-hosted n8n workflows via Docker Compose. Webhook calls verify Web Crypto HMAC-SHA256 signatures in constant time, overdue reminder write-backs stay idempotent across retries, and an error workflow prevents silent failures.</p>
+            <div class="work-meta mono">Node.js 22+, Zero Dependencies, Telegram API, systemd / launchd</div>
+            <h3>luvus-tg-bridge</h3>
+            <p>Zero-dependency Telegram control bridge and background daemon for terminal AI agents (<span class="mono">Luvus</span> and <span class="mono">agy</span>). Enforces fail-closed single-user auth, zero shell interpolation (<span class="mono">execFile</span> / <span class="mono">spawn</span>), interactive inline buttons, stale-session recovery, bidirectional file transfer with a secret-file blocklist, and a bounded persistent outbox across network drops.</p>
             <div class="work-links">
-              <a class="text-link" href="https://github.com/lutv/lendloop" target="_blank" rel="noopener noreferrer">View repository</a>
+              <a class="text-link" href="https://github.com/lutv/luvus-telegram" target="_blank" rel="noopener noreferrer">View repository</a>
             </div>
           </article>
 
